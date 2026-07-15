@@ -14,6 +14,8 @@ and generate challans.
 - Java
 - MySQL
 - JDBC
+- SpringBoot
+
 
 ## How to Run
 1. Import project into IntelliJ
